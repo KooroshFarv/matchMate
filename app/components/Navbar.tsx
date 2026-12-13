@@ -4,12 +4,6 @@ import Link from 'next/link'
 import { useState } from 'react'
 import { Menu, X } from 'lucide-react'
 import { Button } from '@/app/components/ui/button'
-import {
-  SignInButton,
-  SignedIn,
-  SignedOut,
-  UserButton,
-} from '@clerk/nextjs'
 
 const Navbar = () => {
   const [open, setOpen] = useState(false)
@@ -34,19 +28,13 @@ const Navbar = () => {
         </Link>
       </div>
 
-      {/* Desktop auth */}
+      {/* Desktop call to action */}
       <div className="hidden md:block flex-shrink-0">
-        <SignedOut>
-          <SignInButton mode="redirect" forceRedirectUrl="/dashboard">
-            <Button size="sm" className="bg-[#3F4F44] hover:bg-[#2C3930] text-[#DCD7C9]">
-              Sign In
-            </Button>
-          </SignInButton>
-        </SignedOut>
-
-        <SignedIn>
-          <UserButton afterSignOutUrl="/" />
-        </SignedIn>
+        <Link href="/design">
+          <Button size="sm" className="bg-[#3F4F44] hover:bg-[#2C3930] text-[#DCD7C9]">
+            Try it
+          </Button>
+        </Link>
       </div>
 
       {/* Mobile menu button */}
@@ -87,20 +75,6 @@ const Navbar = () => {
           <Link href="/#contact" onClick={() => setOpen(false)} className="text-lg hover:text-[#DCD7C9]/80 transition">
             Contact
           </Link>
-
-          <SignedOut>
-            <SignInButton mode="redirect" forceRedirectUrl="/dashboard">
-              <Button onClick={() => setOpen(false)} className="mt-2 text-[#DCD7C9] hover:bg-black w-fit">
-                Sign In
-              </Button>
-            </SignInButton>
-          </SignedOut>
-
-          <SignedIn>
-            <div onClick={() => setOpen(false)} className="mt-2">
-              <UserButton afterSignOutUrl="/" />
-            </div>
-          </SignedIn>
         </div>
       </div>
     </nav>
