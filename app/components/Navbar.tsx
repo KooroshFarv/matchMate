@@ -23,13 +23,13 @@ const Navbar = () => {
 
       {/* Center nav links */}
       <div className="hidden md:flex flex-1 justify-center gap-10">
-        <Link href="/inspiration" className="hover:text-[#DCD7C9]/80 transition">
-          Inspiration
+        <Link href="/design" className="hover:text-[#DCD7C9]/80 transition">
+          Stage a Room
         </Link>
-        <Link href="#" className="hover:text-[#DCD7C9]/80 transition">
-          Match Items
+        <Link href="/#faq" className="hover:text-[#DCD7C9]/80 transition">
+          FAQ
         </Link>
-        <Link href="#" className="hover:text-[#DCD7C9]/80 transition">
+        <Link href="/#contact" className="hover:text-[#DCD7C9]/80 transition">
           Contact
         </Link>
       </div>
@@ -78,13 +78,13 @@ const Navbar = () => {
         </button>
 
         <div className="flex flex-col gap-6">
-          <Link href="/inspiration" onClick={() => setOpen(false)} className="text-lg hover:text-[#DCD7C9]/80 transition">
-            Inspiration
+          <Link href="/design" onClick={() => setOpen(false)} className="text-lg hover:text-[#DCD7C9]/80 transition">
+            Stage a Room
           </Link>
-          <Link href="#" onClick={() => setOpen(false)} className="text-lg hover:text-[#DCD7C9]/80 transition">
-            Match Items
+          <Link href="/#faq" onClick={() => setOpen(false)} className="text-lg hover:text-[#DCD7C9]/80 transition">
+            FAQ
           </Link>
-          <Link href="#" onClick={() => setOpen(false)} className="text-lg hover:text-[#DCD7C9]/80 transition">
+          <Link href="/#contact" onClick={() => setOpen(false)} className="text-lg hover:text-[#DCD7C9]/80 transition">
             Contact
           </Link>
 
